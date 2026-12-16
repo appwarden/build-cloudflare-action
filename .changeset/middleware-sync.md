@@ -2,4 +2,4 @@
 "@appwarden/build-cloudflare-action": minor
 ---
 
-Sync @appwarden/middleware to version 3.17.16
+Sync @appwarden/middleware to version 3.18.3
